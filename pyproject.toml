@@ -1,0 +1,14 @@
+[project]
+name = "matiz"
+version = "0.1.0"
+description = "Finds the main colors of an image with k-means and names them with k-NN trained on the XKCD color survey."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.15"
+dependencies = ["numpy", "pillow", "scikit-learn"]
+
+[dependency-groups]
+dev = ["matplotlib", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
